@@ -1,0 +1,4 @@
+todo
+
+program does not exit, always ask for next thing to search
+separate between defective and working
